@@ -5,6 +5,8 @@ Built with plain HTML, CSS and vanilla JavaScript. No build step, no backend, no
 
 Developed by **PythosX**.
 
+Website Template I use for Hands-on-Experience Enjoy 
+
 ## Folder structure
 
 ```
